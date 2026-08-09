@@ -3,3 +3,6 @@ este es el archivo 2 para practicar con git
 cambios visibles
 
 otro cambio
+
+
+chancchito feliz
